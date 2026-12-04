@@ -1,3 +1,12 @@
+> **Fork notice.** This is a fork of [soumboussaha/FP-tracer](https://github.com/soumboussaha/FP-tracer), the artifact of the POPETS 2024 paper on detecting browser fingerprinting with taint tracking. All credit for the tool and the method goes to the original authors. This fork only changes the crawler's consent handling and adds a small study kit.
+>
+> ### What changed
+> - **Why:** the Consent-O-Matic 1.0.10 add-on bundled in `crawler/bin/browser-profiles/` gets disabled in the bundled Foxhound build (Firefox 98), which makes the `acceptAll`/`rejectAll` scans stop with `Found no CMP`. Likely cause (inferred, not proven): Mozilla's add-on signing root certificate expired in March 2025. The `doNothing` mode is unaffected because it never used the extension.
+> - **Fix:** `crawler/crawls/fingerprinting-crawl.js` now has `tryConsentClick`, which looks through all frames for known consent-banner buttons and clicks them (with a JavaScript-click fallback, since normal clicks time out in Foxhound). A successful click is recorded as a consent event with `cmp: "click:<selector>"`.
+> - **Coverage is limited.** Selectors exist for OneTrust, Cookiebot, Didomi, Usercentrics and a few site-specific banners (coolmod.com, cyberport.de, power.se, cdon.se). Only some have been tested on live sites, and it is not a replacement for Consent-O-Matic's broad CMP coverage.
+> - **`crawler/fp_tracer_small_study/`:** scripts, notes and reference tables for a small study (six shops, homepage only, three repetitions, accept / reject / do-nothing). See its `README.md` and `METHODS.md`. Raw crawl sessions and screenshots are not included. Counts are taint-flow messages and are not validated as fingerprinting.
+> - Tested on WSL2 + Docker. Rebuild the Docker image after editing the crawler: `sudo docker build --tag fingerprint-consent-docker .`
+
 
 # FP-tracer Artifact Release
 
