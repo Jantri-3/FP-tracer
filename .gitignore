@@ -1,5 +1,5 @@
 
-.env # local crawl artifacts
+
 crawler/output/
 crawler/**/*.bak
 crawler/fp_tracer_small_study/sessions/
