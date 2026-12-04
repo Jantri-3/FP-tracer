@@ -1,0 +1,8 @@
+[
+ {"site_id":"ES-tech","country":"ES","sector":"electronics","domain":"worten.es","urls":["https://www.worten.es/"]},
+ {"site_id":"DE-tech","country":"DE","sector":"electronics","domain":"notebooksbilliger.de","urls":["https://www.notebooksbilliger.de/"]},
+ {"site_id":"SE-tech","country":"SE","sector":"electronics","domain":"power.se","urls":["https://www.power.se/"]},
+ {"site_id":"ES-general","country":"ES","sector":"general_retail","domain":"elcorteingles.es","urls":["https://www.elcorteingles.es/"]},
+ {"site_id":"DE-general","country":"DE","sector":"general_retail","domain":"zalando.de","urls":["https://www.zalando.de/"]},
+ {"site_id":"SE-general","country":"SE","sector":"general_retail","domain":"cdon.se","urls":["https://cdon.se/"]}
+]

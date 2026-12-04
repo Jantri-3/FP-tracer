@@ -1,0 +1,8 @@
+[
+  {"site_id":"ES-tech","country":"ES","sector":"electronics","domain":"pccomponentes.com","urls":["https://www.pccomponentes.com/"]},
+  {"site_id":"DE-tech","country":"DE","sector":"electronics","domain":"mediamarkt.de","urls":["https://www.mediamarkt.de/"]},
+  {"site_id":"SE-tech","country":"SE","sector":"electronics","domain":"power.se","urls":["https://www.power.se/"]},
+  {"site_id":"ES-general","country":"ES","sector":"general_retail","domain":"elcorteingles.es","urls":["https://www.elcorteingles.es/"]},
+  {"site_id":"DE-general","country":"DE","sector":"general_retail","domain":"otto.de","urls":["https://www.otto.de/"]},
+  {"site_id":"SE-general","country":"SE","sector":"general_retail","domain":"cdon.se","urls":["https://cdon.se/"]}
+]

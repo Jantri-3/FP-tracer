@@ -1,0 +1,308 @@
+[
+ {
+  "site_id": "ES-tech",
+  "country": "ES",
+  "sector": "electronics",
+  "domain": "pccomponentes.com",
+  "urls": [
+   "https://www.pccomponentes.com/"
+  ]
+ },
+ {
+  "site_id": "DE-tech",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "mediamarkt.de",
+  "urls": [
+   "https://www.mediamarkt.de/"
+  ]
+ },
+ {
+  "site_id": "SE-tech",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "power.se",
+  "urls": [
+   "https://www.power.se/"
+  ]
+ },
+ {
+  "site_id": "ES-general",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "elcorteingles.es",
+  "urls": [
+   "https://www.elcorteingles.es/"
+  ]
+ },
+ {
+  "site_id": "DE-general",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "otto.de",
+  "urls": [
+   "https://www.otto.de/"
+  ]
+ },
+ {
+  "site_id": "SE-general",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "cdon.se",
+  "urls": [
+   "https://cdon.se/"
+  ]
+ },
+ {
+  "site_id": "ES-amazon_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "amazon.es",
+  "urls": [
+   "https://www.amazon.es/"
+  ]
+ },
+ {
+  "site_id": "ES-mediamarkt_es",
+  "country": "ES",
+  "sector": "electronics",
+  "domain": "mediamarkt.es",
+  "urls": [
+   "https://www.mediamarkt.es/"
+  ]
+ },
+ {
+  "site_id": "ES-zalando_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "zalando.es",
+  "urls": [
+   "https://www.zalando.es/"
+  ]
+ },
+ {
+  "site_id": "ES-carrefour_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "carrefour.es",
+  "urls": [
+   "https://www.carrefour.es/"
+  ]
+ },
+ {
+  "site_id": "ES-fnac_es",
+  "country": "ES",
+  "sector": "electronics",
+  "domain": "fnac.es",
+  "urls": [
+   "https://www.fnac.es/"
+  ]
+ },
+ {
+  "site_id": "ES-decathlon_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "decathlon.es",
+  "urls": [
+   "https://www.decathlon.es/"
+  ]
+ },
+ {
+  "site_id": "ES-worten_es",
+  "country": "ES",
+  "sector": "electronics",
+  "domain": "worten.es",
+  "urls": [
+   "https://www.worten.es/"
+  ]
+ },
+ {
+  "site_id": "ES-leroymerlin_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "leroymerlin.es",
+  "urls": [
+   "https://www.leroymerlin.es/"
+  ]
+ },
+ {
+  "site_id": "ES-wallapop_com",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "wallapop.com",
+  "urls": [
+   "https://www.wallapop.com/"
+  ]
+ },
+ {
+  "site_id": "ES-alcampo_es",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "alcampo.es",
+  "urls": [
+   "https://www.alcampo.es/"
+  ]
+ },
+ {
+  "site_id": "DE-amazon_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "amazon.de",
+  "urls": [
+   "https://www.amazon.de/"
+  ]
+ },
+ {
+  "site_id": "DE-ebay_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "ebay.de",
+  "urls": [
+   "https://www.ebay.de/"
+  ]
+ },
+ {
+  "site_id": "DE-saturn_de",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "saturn.de",
+  "urls": [
+   "https://www.saturn.de/"
+  ]
+ },
+ {
+  "site_id": "DE-zalando_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "zalando.de",
+  "urls": [
+   "https://www.zalando.de/"
+  ]
+ },
+ {
+  "site_id": "DE-aboutyou_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "aboutyou.de",
+  "urls": [
+   "https://www.aboutyou.de/"
+  ]
+ },
+ {
+  "site_id": "DE-notebooksbilliger_de",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "notebooksbilliger.de",
+  "urls": [
+   "https://www.notebooksbilliger.de/"
+  ]
+ },
+ {
+  "site_id": "DE-cyberport_de",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "cyberport.de",
+  "urls": [
+   "https://www.cyberport.de/"
+  ]
+ },
+ {
+  "site_id": "DE-douglas_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "douglas.de",
+  "urls": [
+   "https://www.douglas.de/"
+  ]
+ },
+ {
+  "site_id": "DE-dm_de",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "dm.de",
+  "urls": [
+   "https://www.dm.de/"
+  ]
+ },
+ {
+  "site_id": "SE-amazon_se",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "amazon.se",
+  "urls": [
+   "https://www.amazon.se/"
+  ]
+ },
+ {
+  "site_id": "SE-elgiganten_se",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "elgiganten.se",
+  "urls": [
+   "https://www.elgiganten.se/"
+  ]
+ },
+ {
+  "site_id": "SE-komplett_se",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "komplett.se",
+  "urls": [
+   "https://www.komplett.se/"
+  ]
+ },
+ {
+  "site_id": "SE-webhallen_com",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "webhallen.com",
+  "urls": [
+   "https://www.webhallen.com/"
+  ]
+ },
+ {
+  "site_id": "SE-inet_se",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "inet.se",
+  "urls": [
+   "https://www.inet.se/"
+  ]
+ },
+ {
+  "site_id": "SE-netonnet_se",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "netonnet.se",
+  "urls": [
+   "https://www.netonnet.se/"
+  ]
+ },
+ {
+  "site_id": "SE-apotea_se",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "apotea.se",
+  "urls": [
+   "https://www.apotea.se/"
+  ]
+ },
+ {
+  "site_id": "SE-tradera_com",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "tradera.com",
+  "urls": [
+   "https://www.tradera.com/"
+  ]
+ },
+ {
+  "site_id": "SE-jula_se",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "jula.se",
+  "urls": [
+   "https://www.jula.se/"
+  ]
+ }
+]

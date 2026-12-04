@@ -1,0 +1,92 @@
+[
+ {
+  "site_id": "ES-tech",
+  "country": "ES",
+  "sector": "electronics",
+  "domain": "coolmod.com",
+  "urls": [
+   "https://www.coolmod.com/"
+  ]
+ },
+ {
+  "site_id": "ES-general",
+  "country": "ES",
+  "sector": "general_retail",
+  "domain": "elcorteingles.es",
+  "urls": [
+   "https://www.elcorteingles.es/"
+  ]
+ },
+ {
+  "site_id": "SE-general",
+  "country": "SE",
+  "sector": "general_retail",
+  "domain": "cdon.se",
+  "urls": [
+   "https://cdon.se/"
+  ]
+ },
+ {
+  "site_id": "SE-tech",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "power.se",
+  "urls": [
+   "https://www.power.se/"
+  ]
+ },
+ {
+  "site_id": "DE-caseking",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "caseking.de",
+  "urls": [
+   "https://www.caseking.de/"
+  ]
+ },
+ {
+  "site_id": "DE-tech",
+  "country": "DE",
+  "sector": "electronics",
+  "domain": "cyberport.de",
+  "urls": [
+   "https://www.cyberport.de/"
+  ]
+ },
+ {
+  "site_id": "DE-dm",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "dm.de",
+  "urls": [
+   "https://www.dm.de/"
+  ]
+ },
+ {
+  "site_id": "DE-douglas",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "douglas.de",
+  "urls": [
+   "https://www.douglas.de/"
+  ]
+ },
+ {
+  "site_id": "DE-general",
+  "country": "DE",
+  "sector": "general_retail",
+  "domain": "zalando.de",
+  "urls": [
+   "https://www.zalando.de/"
+  ]
+ },
+ {
+  "site_id": "SE-PC",
+  "country": "SE",
+  "sector": "electronics",
+  "domain": "webhallen.com",
+  "urls": [
+   "https://www.webhallen.com/se/"
+  ]
+ }
+]

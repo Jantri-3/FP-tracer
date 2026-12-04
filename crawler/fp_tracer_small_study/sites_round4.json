@@ -1,0 +1,6 @@
+[
+ {"site_id":"DE-aboutyou","country":"DE","sector":"general_retail","domain":"aboutyou.de","urls":["https://www.aboutyou.de/"]},
+ {"site_id":"DE-douglas","country":"DE","sector":"general_retail","domain":"douglas.de","urls":["https://www.douglas.de/"]},
+ {"site_id":"DE-dm","country":"DE","sector":"general_retail","domain":"dm.de","urls":["https://www.dm.de/"]},
+ {"site_id":"DE-computeruniverse","country":"DE","sector":"electronics","domain":"computeruniverse.net","urls":["https://www.computeruniverse.net/"]}
+]

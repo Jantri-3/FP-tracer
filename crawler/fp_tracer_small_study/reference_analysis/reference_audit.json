@@ -1,0 +1,18 @@
+{
+  "source_rows": 15239,
+  "distinct_keys": 1501,
+  "usable_keys": 1501,
+  "conflicting_keys": 0,
+  "rows_with_repeated_attribute": 5189,
+  "casefold": false,
+  "sha256": "dcbb9c57192f30198e2b7d1e1670f52ddeabfbc7f633832d9ecb1f58d707c650",
+  "casefold_sensitivity": {
+    "source_rows": 15239,
+    "distinct_keys": 1459,
+    "usable_keys": 1459,
+    "conflicting_keys": 0,
+    "rows_with_repeated_attribute": 5189,
+    "casefold": true,
+    "sha256": "dcbb9c57192f30198e2b7d1e1670f52ddeabfbc7f633832d9ecb1f58d707c650"
+  }
+}

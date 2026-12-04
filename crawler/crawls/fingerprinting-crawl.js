@@ -133,6 +133,122 @@ let doScan = async (domain, scanProfile, monitorConsent, urlList = undefined, wo
     }
 
 
+    let tryConsentClickBase = async (page, mode) => {
+        const accept = [
+            '#onetrust-accept-btn-handler',
+            '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll',
+            '#didomi-notice-agree-button',
+            'button[data-testid="uc-accept-all-button"]',
+            'button:has-text("Accept all")', 'button:has-text("Accept All")',
+            'button:has-text("Aceptar todo")', 'button:has-text("Aceptar todas")',
+            'button:has-text("Alle akzeptieren")',
+            'button:has-text("Godkänn alla")', 'button:has-text("Acceptera alla")',
+        ]
+        const reject = [
+            '#onetrust-reject-all-handler',
+            '#CybotCookiebotDialogBodyButtonDecline',
+            '#didomi-notice-disagree-button',
+            'button[data-testid="uc-deny-all-button"]',
+            'button:has-text("Reject all")', 'button:has-text("Reject All")',
+            'button:has-text("Rechazar todo")', 'button:has-text("Rechazar todas")',
+            'button:has-text("Alle ablehnen")',
+            'button:has-text("Avvisa alla")',
+        ]
+        const selectors = mode === 'acceptAll' ? accept : reject
+        for (const frame of page.frames()) {
+            for (const sel of selectors) {
+                try {
+                    const el = await frame.$(sel)
+                    if (el && !(await el.isVisible())) { logging.logVerbose(`- found ${sel} but it is not visible`, worker) }
+                    if (el && await el.isVisible()) {
+                        try { await el.click({ timeout: 3000 }) } catch (clickErr) {
+                            logging.logVerbose(`- normal click failed for ${sel} (${String(clickErr).slice(0, 120)}), using JS click`, worker)
+                            await el.evaluate(node => node.click())
+                        }
+                        logging.logVerbose(`- Clicked consent button (${sel})`, worker)
+                        return sel
+                    }
+                } catch (e) { logging.logVerbose(`- consent selector error (${sel}): ${String(e).slice(0, 120)}`, worker) }
+            }
+        }
+        return undefined
+    }
+
+    // --- extra consent selectors (patch_extra_selectors.py) ---
+    let consentPanelOpened = new WeakSet()
+    let clickConsentIn = async (frame, sel) => {
+        const el = await frame.$(sel)
+        if (!el) { return false }
+        if (!(await el.isVisible())) { return false }
+        try {
+            await el.click({ timeout: 3000 })
+        } catch (clickErr) {
+            logging.logVerbose('- normal click failed for ' + sel + ' (' + String(clickErr).split('\n')[0] + ')', worker)
+            await el.evaluate(node => node.click())
+        }
+        logging.logVerbose('- Clicked consent button (' + sel + ')', worker)
+        return true
+    }
+    let tryConsentClick = async (page, mode) => {
+        const base = await tryConsentClickBase(page, mode)
+        if (base) { return base }
+        const extra = {
+            acceptAll: [
+                'text="Einverstanden"', 'button:text-is("Einverstanden")',
+                'button:has-text("Acceptera alla")', '[role="button"]:has-text("Acceptera alla")', 'a:has-text("Acceptera alla")',
+            ],
+            rejectAll: [
+                'text="Nicht einverstanden"', 'button:text-is("Nicht einverstanden")',
+                'button:has-text("Endast nödvändiga")', '[role="button"]:has-text("Endast nödvändiga")', 'a:has-text("Endast nödvändiga")',
+                'button:has-text("Avvisa alla")', 'button:has-text("Neka alla")', 'button:has-text("Avvisa")',
+            ],
+        }[mode] || []
+        const panelReject = [
+            'button:has-text("Avvisa alla")', 'button:has-text("Neka alla")', 'button:has-text("Neka allt")',
+            'button:has-text("Endast nödvändiga")', 'button:has-text("Spara och stäng")',
+        ]
+        const opener = ['button:has-text("Mer information")', 'a:has-text("Mer information")', 'button:has-text("Anpassa")']
+        for (const frame of page.frames()) {
+            for (const sel of extra) {
+                try { if (await clickConsentIn(frame, sel)) { return sel } }
+                catch (e) { logging.logVerbose('- extra selector error (' + sel + '): ' + String(e).split('\n')[0], worker) }
+            }
+        }
+        if (mode === 'rejectAll') {
+            if (consentPanelOpened.has(page)) {
+                for (const frame of page.frames()) {
+                    for (const sel of panelReject) {
+                        try {
+                            if (await clickConsentIn(frame, sel)) {
+                                if (sel.includes('Neka allt')) {
+                                    await new Promise(resolve => setTimeout(resolve, 800))
+                                    for (const f2 of page.frames()) {
+                                        try { if (await clickConsentIn(f2, 'button:has-text("Spara")')) { return 'panel > ' + sel + ' + Spara' } } catch (e2) { }
+                                    }
+                                }
+                                return 'panel > ' + sel
+                            }
+                        } catch (e) { logging.logVerbose('- panel selector error (' + sel + '): ' + String(e).split('\n')[0], worker) }
+                    }
+                }
+            } else {
+                for (const frame of page.frames()) {
+                    for (const sel of opener) {
+                        try {
+                            if (await clickConsentIn(frame, sel)) {
+                                consentPanelOpened.add(page)
+                                await new Promise(resolve => setTimeout(resolve, 1500))
+                                return undefined
+                            }
+                        } catch (e) { logging.logVerbose('- opener error (' + sel + '): ' + String(e).split('\n')[0], worker) }
+                    }
+                }
+            }
+        }
+        return undefined
+    }
+    // --- end extra consent selectors ---
+
     let registerConsentMonitoring = (page, consentEventArray) => {
         page.on('console', msg => {
 
@@ -226,6 +342,19 @@ let doScan = async (domain, scanProfile, monitorConsent, urlList = undefined, wo
             await gotoPage(url)
             logging.logVerbose(`- waiting for ${time}ms`, worker)
             await new Promise(resolve => setTimeout(resolve, time / 2))
+            if (monitorConsent && urlList !== undefined && result.pages.length === 1 && (scanProfile === 'acceptAll' || scanProfile === 'rejectAll')) {
+                let clickedSelector
+                for (let attempt = 0; attempt < 20 && !clickedSelector; attempt++) {
+                    clickedSelector = await tryConsentClick(page, scanProfile)
+                    if (!clickedSelector) { await new Promise(resolve => setTimeout(resolve, 1000)) }
+                }
+                if (clickedSelector) {
+                    result.consentEvents.push({ time: logging.currentTime(), text: 'clicked ' + clickedSelector, type: 'positive', cmp: 'click:' + clickedSelector, page: 0 })
+                    await new Promise(resolve => setTimeout(resolve, 3000))
+                } else {
+                    logging.logVerbose('- No known consent button found', worker)
+                }
+            }
             logging.logVerbose(`- Scrolling to bottom`, worker)
             await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
             await new Promise(resolve => setTimeout(resolve, time / 2))
@@ -251,6 +380,19 @@ let doScan = async (domain, scanProfile, monitorConsent, urlList = undefined, wo
 
             logging.logVerbose(`- Waiting on page for ${config.timePerFirstPage} seconds`, worker)
             await new Promise(resolve => setTimeout(resolve, config.timePerFirstPage / 2))
+            if (monitorConsent && (scanProfile === 'acceptAll' || scanProfile === 'rejectAll')) {
+                let clickedSelector
+                for (let attempt = 0; attempt < 20 && !clickedSelector; attempt++) {
+                    clickedSelector = await tryConsentClick(page, scanProfile)
+                    if (!clickedSelector) { await new Promise(resolve => setTimeout(resolve, 1000)) }
+                }
+                if (clickedSelector) {
+                    result.consentEvents.push({ time: logging.currentTime(), text: 'clicked ' + clickedSelector, type: 'positive', cmp: 'click:' + clickedSelector, page: 0 })
+                    await new Promise(resolve => setTimeout(resolve, 3000))
+                } else {
+                    logging.logVerbose('- No known consent button found', worker)
+                }
+            }
             logging.logVerbose(`- Scrolling to bottom`, worker)
             await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
             await new Promise(resolve => setTimeout(resolve, config.timePerFirstPage / 2))

@@ -1,0 +1,5 @@
+[
+ {"site_id":"DE-caseking","country":"DE","sector":"electronics","domain":"caseking.de","urls":["https://www.caseking.de/"]},
+ {"site_id":"DE-douglas","country":"DE","sector":"general_retail","domain":"douglas.de","urls":["https://www.douglas.de/"]},
+ {"site_id":"DE-dm","country":"DE","sector":"general_retail","domain":"dm.de","urls":["https://www.dm.de/"]}
+]

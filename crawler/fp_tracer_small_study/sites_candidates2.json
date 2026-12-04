@@ -1,0 +1,6 @@
+[
+ {"site_id":"SE-general","country":"SE","sector":"general_retail","domain":"cdon.se","urls":["https://cdon.se/"]},
+ {"site_id":"ES-coolmod","country":"ES","sector":"electronics","domain":"coolmod.com","urls":["https://www.coolmod.com/"]},
+ {"site_id":"ES-pcbox","country":"ES","sector":"electronics","domain":"pcbox.com","urls":["https://www.pcbox.com/"]},
+ {"site_id":"DE-alternate","country":"DE","sector":"electronics","domain":"alternate.de","urls":["https://www.alternate.de/"]}
+]

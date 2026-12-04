@@ -1,0 +1,82 @@
+source,design,vantage,domain,country,sector,repetition,mode,complete,pages,raw_findings,network_findings,storage_findings,consent_click,validated
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,1,acceptAll,True,1,29,29,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,1,doNothing,True,1,14,14,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,1,rejectAll,True,1,15,15,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,2,acceptAll,True,1,29,29,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,2,doNothing,True,1,14,14,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,2,rejectAll,True,1,14,14,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,3,acceptAll,True,1,29,29,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,3,doNothing,True,1,14,14,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",caseking.de,DE,electronics,3,rejectAll,True,1,15,15,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,1,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,1,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,1,rejectAll,True,1,1,1,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,2,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,2,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,2,rejectAll,True,1,1,1,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,3,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,3,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cyberport.de,DE,electronics,3,rejectAll,True,1,1,1,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,1,acceptAll,False,0,,,,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,1,doNothing,True,1,1,1,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,1,rejectAll,True,1,2,1,1,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,2,acceptAll,True,1,22,21,1,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,2,doNothing,True,1,1,1,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,2,rejectAll,True,1,2,1,1,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,3,acceptAll,True,1,22,21,1,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,3,doNothing,True,1,1,1,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",dm.de,DE,general_retail,3,rejectAll,True,1,2,1,1,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,1,acceptAll,True,1,26,26,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,1,doNothing,True,1,4,4,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,1,rejectAll,True,1,6,6,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,2,acceptAll,True,1,22,22,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,2,doNothing,True,1,4,4,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,2,rejectAll,True,1,6,6,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,3,acceptAll,True,1,26,26,0,True,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,3,doNothing,True,1,4,4,0,False,False
+study-20261202T162520Z,fixed_url_study,"this PC (WSL2, Docker, Madrid)",douglas.de,DE,general_retail,3,rejectAll,True,1,6,6,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,1,acceptAll,True,1,16,16,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,1,doNothing,True,1,14,14,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,1,rejectAll,True,1,15,15,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,2,acceptAll,True,1,16,16,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,2,doNothing,True,1,14,14,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,2,rejectAll,True,1,15,15,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,3,acceptAll,True,1,16,16,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,3,doNothing,True,1,14,14,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",zalando.de,DE,general_retail,3,rejectAll,True,1,15,15,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,1,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,1,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,1,rejectAll,True,1,2,2,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,2,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,2,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,2,rejectAll,True,1,2,2,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,3,acceptAll,True,1,9,9,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,3,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",coolmod.com,ES,electronics,3,rejectAll,True,1,2,2,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,1,acceptAll,True,1,47,47,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,1,doNothing,True,1,29,29,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,1,rejectAll,True,1,27,27,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,2,acceptAll,True,1,46,46,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,2,doNothing,True,1,29,29,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,2,rejectAll,True,1,30,30,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,3,acceptAll,True,1,46,46,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,3,doNothing,True,1,29,29,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",elcorteingles.es,ES,general_retail,3,rejectAll,True,1,30,30,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,1,acceptAll,True,1,14,14,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,1,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,1,rejectAll,True,1,2,2,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,2,acceptAll,True,1,14,14,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,2,doNothing,True,1,1,1,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,2,rejectAll,True,1,4,4,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,3,acceptAll,True,1,14,14,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,3,doNothing,True,1,0,0,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",cdon.se,SE,general_retail,3,rejectAll,True,1,2,2,0,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,1,acceptAll,True,1,28,26,1,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,1,doNothing,True,1,8,7,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,1,rejectAll,True,1,10,8,1,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,2,acceptAll,False,0,,,,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,2,doNothing,True,1,8,7,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,2,rejectAll,True,1,10,8,1,True,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,3,acceptAll,False,0,,,,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,3,doNothing,True,1,8,7,0,False,False
+study-20261123T161744Z,fixed_url_study,"my PC, WSL2, Madrid",power.se,SE,electronics,3,rejectAll,True,1,10,8,1,True,False

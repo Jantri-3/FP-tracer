@@ -1,0 +1,6 @@
+[
+ {"site_id":"ES-fnac","country":"ES","sector":"electronics","domain":"fnac.es","urls":["https://www.fnac.es/"]},
+ {"site_id":"ES-mediamarkt","country":"ES","sector":"electronics","domain":"mediamarkt.es","urls":["https://www.mediamarkt.es/"]},
+ {"site_id":"DE-cyberport","country":"DE","sector":"electronics","domain":"cyberport.de","urls":["https://www.cyberport.de/"]},
+ {"site_id":"DE-saturn","country":"DE","sector":"electronics","domain":"saturn.de","urls":["https://www.saturn.de/"]}
+]

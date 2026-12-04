@@ -1,0 +1,24 @@
+
+.env # local crawl artifacts
+crawler/output/
+crawler/**/*.bak
+crawler/fp_tracer_small_study/sessions/
+crawler/fp_tracer_small_study/**/screenshots/
+
+# local crawl artifacts
+.env
+crawler/output/
+crawler/*.log
+crawler/*.zip
+crawler/*.zip:Zone.Identifier
+crawler/workerStatus_*.json
+crawler/currentWorkerStatus.json
+crawler/test_filter*.json
+crawler/crawls/*.bak*
+crawler/node_modules/
+*.Zone.Identifier
+__pycache__/
+*.pyc
+study_changes/
+large files .zip
+crawler/fp_tracer_small_study/results/

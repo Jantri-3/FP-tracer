@@ -1,0 +1,6 @@
+[
+ {"site_id":"DE-conrad","country":"DE","sector":"electronics","domain":"conrad.de","urls":["https://www.conrad.de/"]},
+ {"site_id":"DE-caseking","country":"DE","sector":"electronics","domain":"caseking.de","urls":["https://www.caseking.de/"]},
+ {"site_id":"DE-kaufland","country":"DE","sector":"general_retail","domain":"kaufland.de","urls":["https://www.kaufland.de/"]},
+ {"site_id":"DE-ebay","country":"DE","sector":"general_retail","domain":"ebay.de","urls":["https://www.ebay.de/"]}
+]

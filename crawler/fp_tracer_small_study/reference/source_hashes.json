@@ -1,0 +1,17 @@
+{
+  "Entropy.csv": {
+    "bytes": 4356750,
+    "sha256": "dcbb9c57192f30198e2b7d1e1670f52ddeabfbc7f633832d9ecb1f58d707c650",
+    "git_blob": "b988c9e1acb803c673bb1a02d2fadd3c26bc0d59"
+  },
+  "Donothing_scan_analysis.ipynb": {
+    "bytes": 65170,
+    "sha256": "5e240ea2a538ffb94075378bb33b51faedbeaffd333eb2bf707a5d912dfb7d42",
+    "git_blob": "96dbb36ae0cb87fc3af53ee09a6bd6aee3b48d77"
+  },
+  "upstream_fingerprinting-crawl.js": {
+    "bytes": 14288,
+    "sha256": "57071c91c12adc77b493237b41e8f7890abdc24fe6fe2b520a0db47b8d0a9e33",
+    "git_blob": "a1ed550ecd472f3435e4b6a688698c8e6ae364c2"
+  }
+}
